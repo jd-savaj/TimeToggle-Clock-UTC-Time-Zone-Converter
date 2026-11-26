@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "TimeToggle Clock: UTC Time & Zone Converter",
+  "description": "Displays the Live UTC Clock, Instant Time Zone Converter, & Meeting Planner. Lightweight & Private.",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon16.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+   "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+T",
+        "mac": "Command+T"
+      },
+      "description": "Opens the TimeToggle Clock popup"
+    }
+  }
+}
